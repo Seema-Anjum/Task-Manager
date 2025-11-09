@@ -1,0 +1,40 @@
+.task-list-container {
+  margin: 40px auto;
+  width: 90%;
+  max-width: 800px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.task-table th,
+.task-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-table th {
+  color: #21396c;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 15px; 
+}
+tbody td {
+  font-size: 16px;
+  margin-right: 20px;
+  padding: 12px 15px;
+  color: #555;
+  font-weight: 500;
+
+}
+.task-table tr:hover {
+  background-color: #f9f9f9;
+}
